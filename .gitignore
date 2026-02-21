@@ -1,0 +1,9 @@
+.DS_Store
+.DerivedData/
+
+# Xcode user data
+*.xcuserstate
+xcuserdata/
+
+# Build artifacts
+build/
